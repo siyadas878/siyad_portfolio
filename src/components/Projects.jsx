@@ -6,38 +6,80 @@ import { ExternalLink, Github, Apple, Smartphone } from "lucide-react";
 
 const projectsData = [
   {
+    title: "3S Business",
+    company: "3S Group · Dubai",
+    description: "All-in-one business services platform for the UAE: company formation, visa processing, licensing and workspace bookings, with real-time service tracking and secure in-app payments.",
+    highlights: [
+      "Flutter app backed by Django REST APIs integrated with Odoo ERP",
+      "N-Genius payment gateway, rewards, loyalty and push notifications",
+      "Next.js admin portal, deployed on AWS with Nginx, Gunicorn and PM2"
+    ],
+    image: "/images/3s_business.jpg",
+    tags: ["Flutter", "Django REST", "Odoo ERP", "N-Genius", "Next.js", "AWS"],
+    links: {
+      web: "https://3sbusinessme.com/",
+      ios: "https://apps.apple.com/ae/app/3s-business/id6791961101",
+      android: "https://play.google.com/store/apps/details?id=com.my_business.app"
+    },
+    github: "#"
+  },
+  {
+    title: "BizCity Workspace",
+    company: "3S Group · Dubai",
+    description: "Coworking and business workspace platform for booking coworking spaces, meeting rooms, offices and conference rooms, with tenant services, café ordering and an AI assistant.",
+    highlights: [
+      "Workspace booking across multiple BizCity locations and facility types",
+      "Tenant management, credit/reward system, café loyalty and promotions",
+      "Next.js admin dashboard for locations, spaces, bookings, tenants and pricing"
+    ],
+    image: "/images/bizcity_workspace.jpg",
+    tags: ["Flutter", "Next.js", "Django REST", "Odoo", "Supabase", "Firebase"],
+    links: {
+      web: "https://bizcitygroup.com/",
+      ios: "https://apps.apple.com/ae/app/bizcity-workspace/id6807295684",
+      android: "https://play.google.com/store/apps/details?id=com.bizcity.app"
+    },
+    github: "#"
+  },
+  {
     title: "ByteFlow",
-    description: "Architected a domain-agnostic Flutter Web & Mobile framework, reducing client development costs by 35% with modular architecture.",
+    company: "DifferentByte Technologies",
+    description: "Domain-agnostic Flutter Web framework with an AI-powered Content Studio, cutting client development costs by 35% and user task completion time by 60%.",
+    highlights: [
+      "Reusable component libraries and modular architecture",
+      "Resilient WebSocket sync with sub-100ms latency under load",
+      "Multi-domain OAuth2 / Google Sign-In that boosted conversion by 40%"
+    ],
     image: "/images/byteflow_image.png",
-    tags: ["Flutter", "Dart", "WebSockets", "OAuth2"],
+    tags: ["Flutter Web", "Generative AI", "WebSockets", "OAuth2"],
     links: {
       web: "https://byteflow.bot/"
     },
     github: "#"
   },
   {
-    title: "Courseway",
-    description: "Streamlined the study abroad process, from course discovery to applications with a unified frontend for web, Android, and iOS.",
+    title: "Courseway (Course Connect)",
+    description: "Cross-platform app that streamlines the study abroad process, from course discovery to applications, with detailed course, institution and pricing information.",
     image: "/images/courseconnect_image.png",
-    tags: ["Flutter", "Responsive UI", "Client App"],
+    tags: ["Flutter", "Web · Android · iOS", "Responsive UI"],
     links: {
+      web: "https://www.courseway.ai/",
       ios: "https://apps.apple.com/us/app/courseway/id6757051936",
-      android: "https://play.google.com/store/apps/details?id=com.santamonica.courseway",
-      web: "https://www.courseway.ai/"
+      android: "https://play.google.com/store/apps/details?id=com.santamonica.courseway"
     },
     github: "#"
   },
   {
-    title: "MAOWL",
-    description: "Home automation dashboard for controlling smart devices, monitoring sensor data and managing household routines.",
+    title: "MAOWL (Home Automation)",
+    description: "Cross-platform app for controlling smart devices, monitoring sensor data and managing home routines, so users can interact with their home from anywhere in the world.",
     image: "/images/maowl_image.png",
-    tags: ["Flutter", "Supabase", "FastAPI", "Raspberry Pi"],
+    tags: ["Flutter", "Supabase", "Python", "FastAPI", "Raspberry Pi"],
     links: {},
     github: "#"
   },
   {
     title: "Bytes",
-    description: "Food ordering app featuring real-time tracking and secure payments. Includes comprehensive restaurant management modules.",
+    description: "Food ordering and management app for Android and iOS, with real-time order tracking via Firebase and secure payments via Razorpay.",
     image: "/images/bytes_image.png",
     tags: ["Flutter", "Firebase", "Razorpay", "Real-time"],
     links: {
@@ -48,9 +90,9 @@ const projectsData = [
   },
   {
     title: "Centre Square Mall",
-    description: "A comprehensive mall loyalty and experience app designed to enhance shopping with rewards, directories, and real-time updates.",
+    description: "Mall loyalty and experience app that enhances shopping with rewards, vouchers, store directories and real-time updates.",
     image: "/images/centre square.png",
-    tags: ["Flutter", "Loyalty System", "Kochi"],
+    tags: ["Flutter", "Loyalty System", "Rewards"],
     links: {
       ios: "https://apps.apple.com/us/app/centre-square-mall/id6575363880",
       android: "https://play.google.com/store/apps/details?id=com.centresquare.loyalty"
@@ -59,7 +101,7 @@ const projectsData = [
   },
   {
     title: "The Volt",
-    description: "State-of-the-art radar detection app enhancing driver safety with real-time alerts for speed cameras, EV charging stations, and road hazards.",
+    description: "Radar detection app that improves driver safety with real-time alerts for speed cameras, EV charging stations and road hazards.",
     image: "/images/volt.png",
     tags: ["Flutter", "Google Maps", "Real-time Alerts"],
     links: {
@@ -80,7 +122,7 @@ export default function Projects() {
         className={styles.header}
       >
         <h2 className={styles.title}>Major Projects</h2>
-        <p className={styles.subtitle}>Some of my recent enterprise and open-source work</p>
+        <p className={styles.subtitle}>Live products shipped to the App Store, Google Play and the web</p>
       </motion.div>
 
       <div className={styles.grid}>
@@ -90,7 +132,7 @@ export default function Projects() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            transition={{ duration: 0.7, delay: index * 0.15 }}
+            transition={{ duration: 0.7, delay: (index % 2) * 0.15 }}
             className={`glass-card ${styles.card}`}
           >
             <div className={styles.imageWrapper}>
@@ -103,8 +145,16 @@ export default function Projects() {
               />
             </div>
             <div className={styles.content}>
+              {project.company && <span className={styles.company}>{project.company}</span>}
               <h3 className={styles.cardTitle}>{project.title}</h3>
               <p className={styles.description}>{project.description}</p>
+              {project.highlights && (
+                <ul className={styles.highlights}>
+                  {project.highlights.map((h, hIndex) => (
+                    <li key={hIndex}>{h}</li>
+                  ))}
+                </ul>
+              )}
               <div className={styles.tags}>
                 {project.tags.map((tag, tIndex) => (
                   <span key={tIndex} className={styles.tag}>{tag}</span>

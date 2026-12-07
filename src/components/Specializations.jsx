@@ -1,44 +1,56 @@
 "use client"
 import { motion } from "framer-motion";
 import styles from "./Specializations.module.css";
-import { Smartphone, Server, Cpu, Layers, Database, Wrench } from "lucide-react";
+import { Smartphone, Server, Globe, Plug, Layers, Database, Wrench, Users } from "lucide-react";
 
 const skillsData = [
   {
     icon: <Smartphone size={32} />,
-    title: "Core Mobile",
-    skills: ["Flutter", "Dart", "Kotlin (Android)", ".NET MAUI", "Platform Channels"],
+    title: "Programming & Mobile",
+    skills: ["Dart & Flutter", "Kotlin", "Android & iOS", "Platform Channels"],
     color: "rgba(0, 255, 204, 0.4)"
   },
   {
     icon: <Server size={32} />,
-    title: "Backend & Cloud",
-    skills: ["Node.js", "ASP.NET", "Razor", "Python (FastAPI)", "AWS (EC2, S3)", "Firebase"],
+    title: "Backend & APIs",
+    skills: ["Python", "Django & FastAPI", "Node.js", "REST API Development", "WebSocket"],
     color: "rgba(153, 51, 255, 0.4)"
   },
   {
-    icon: <Cpu size={32} />,
-    title: "Video & IoT",
-    skills: ["HLS/RTSP Streaming", "WebRTC", "MQTT", "WebSocket Architecture"],
+    icon: <Globe size={32} />,
+    title: "Web Development",
+    skills: ["Next.js", "React", "JavaScript", "Responsive Web Apps", "Admin Dashboards"],
+    color: "rgba(255, 140, 0, 0.4)"
+  },
+  {
+    icon: <Plug size={32} />,
+    title: "Integrations & Streaming",
+    skills: ["Odoo ERP", "Payment Gateways (N-Genius, Razorpay)", "OAuth 2.0 & Google Sign-In", "AI / LLM & Chatbots", "WebRTC, HLS/RTSP, MQTT"],
     color: "rgba(255, 51, 102, 0.4)"
   },
   {
     icon: <Layers size={32} />,
-    title: "Architecture & State",
-    skills: ["Clean Architecture", "SOLID Principles", "BLOC", "Provider", "MVVM"],
+    title: "Architecture & Engineering",
+    skills: ["Clean Architecture", "SOLID Principles", "MVVM", "BLoC, Provider, GetX", "Modular Architecture"],
     color: "rgba(255, 204, 0, 0.4)"
   },
   {
     icon: <Database size={32} />,
-    title: "Database",
-    skills: ["PostgreSQL", "MongoDB", "SQLite (Drift/Hive)"],
+    title: "Databases & Cloud",
+    skills: ["PostgreSQL & MongoDB", "SQLite & Hive", "Firebase & Supabase", "AWS (EC2, S3)"],
     color: "rgba(0, 204, 255, 0.4)"
   },
   {
     icon: <Wrench size={32} />,
     title: "DevOps & Tools",
-    skills: ["CI/CD (Codemagic/GitHub Actions)", "Git", "Docker", "Figma", "Playwright"],
+    skills: ["Git, GitHub & Docker", "CI/CD (Codemagic, GitHub Actions)", "Nginx, Gunicorn & PM2", "Playwright"],
     color: "rgba(51, 255, 51, 0.4)"
+  },
+  {
+    icon: <Users size={32} />,
+    title: "Delivery & Collaboration",
+    skills: ["Agile, Scrum & Kanban", "SDLC", "Jira, Asana & Trello", "Confluence & Technical Docs"],
+    color: "rgba(255, 102, 204, 0.4)"
   }
 ];
 
@@ -53,7 +65,7 @@ export default function Specializations() {
         className={styles.header}
       >
         <h2 className={styles.title}>Specialisations</h2>
-        <p className={styles.subtitle}>My technical expertise and areas of depth</p>
+        <p className={styles.subtitle}>Technical expertise across mobile, web, backend and cloud</p>
       </motion.div>
 
       <div className={styles.grid}>

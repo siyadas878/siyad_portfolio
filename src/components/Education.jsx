@@ -1,7 +1,7 @@
 "use client"
 import { motion } from "framer-motion";
 import styles from "./Education.module.css";
-import { GraduationCap, Award, Globe } from "lucide-react";
+import { GraduationCap, Award, Globe, Languages } from "lucide-react";
 
 export default function Education() {
   return (
@@ -13,8 +13,8 @@ export default function Education() {
         transition={{ duration: 0.6 }}
         className={styles.header}
       >
-        <h2 className={styles.title}>Education & Achievements</h2>
-        <p className={styles.subtitle}>My academic background and professional recognition</p>
+        <h2 className={styles.title}>Education & More</h2>
+        <p className={styles.subtitle}>Academic background, open source and recognition</p>
       </motion.div>
 
       <div className={styles.grid}>
@@ -31,7 +31,7 @@ export default function Education() {
             <span>Education</span>
           </div>
           <div className={`glass-card ${styles.card}`}>
-            <h3 className={styles.degree}>Bachelor's of Science</h3>
+            <h3 className={styles.degree}>Bachelor&apos;s of Science</h3>
             <span className={styles.major}>Computer Science</span>
             <div className={styles.meta}>
               <span className={styles.institution}>University of Calicut</span>
@@ -60,7 +60,7 @@ export default function Education() {
             <div className={`glass-card ${styles.miniCard}`}>
               <div className={styles.miniHeader}>
                 <h4 className={styles.miniTitle}>Creator of flutter_workflow_builder</h4>
-                <a href="https://pub.dev" target="_blank" rel="noopener noreferrer" className={styles.pubLink}>
+                <a href="https://pub.dev/packages/flutter_workflow_builder" target="_blank" rel="noopener noreferrer" className={styles.pubLink}>
                   <Globe size={16} /> pub.dev
                 </a>
               </div>
@@ -75,6 +75,15 @@ export default function Education() {
               </div>
               <p className={styles.miniDesc}>
                 Recognized for excellence in software delivery and critical problem-solving during high-priority release cycles.
+              </p>
+            </div>
+
+            <div className={`glass-card ${styles.miniCard}`}>
+              <div className={styles.miniHeader}>
+                <h4 className={styles.miniTitle}><Languages size={18} className={styles.icon} /> Languages</h4>
+              </div>
+              <p className={styles.miniDesc}>
+                English · Malayalam · Hindi · Tamil
               </p>
             </div>
           </div>

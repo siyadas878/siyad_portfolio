@@ -5,38 +5,52 @@ import { Briefcase, Calendar, MapPin } from "lucide-react";
 
 const experienceData = [
   {
-    role: "Mobile Application Developer & Solution Consultant",
-    company: "DifferentByte Technologies",
-    duration: "08/2024 – Present",
-    location: "Kochi, Kerala",
+    role: "Software Developer",
+    company: "3S Group",
+    duration: "03/2026 – Present",
+    location: "World Trade Center, Dubai, UAE",
     points: [
-      "Architected 'ByteFlow', a domain-agnostic Flutter Web framework, reducing client development costs by 35%.",
-      "Engineered an AI-Powered Content Studio using Generative AI APIs, cutting user task completion time by 60%.",
-      "Optimized real-time performance to ensure sub-100ms latency under high load using WebSockets.",
-      "Boosted conversion by 40% with a friction-less OAuth2 authentication system."
+      "Develop end-to-end business software spanning Flutter mobile apps, Next.js web platforms, Django backend services and REST APIs.",
+      "Build and maintain backend integrations with Odoo ERP for business operations, tenant management, bookings and services.",
+      "Implement AI-enabled features, including chatbot and large language model integrations.",
+      "Contribute to AWS-based infrastructure and production deployments, covering hosting, configuration and releases.",
+      "Deliver secure, scalable features across the full lifecycle, from requirement analysis through testing and deployment."
     ]
   },
   {
-    role: "Flutter Developer",
+    role: "Full Stack Software Developer",
+    company: "DifferentByte Technologies",
+    duration: "08/2024 – 03/2026",
+    location: "Kochi, Kerala",
+    points: [
+      "Architected 'ByteFlow', a domain-agnostic Flutter Web framework, reducing client development costs by 35% through reusable components and modular architecture.",
+      "Engineered an AI-Powered Content Studio using Generative AI APIs, cutting user task completion time by 60%.",
+      "Implemented a resilient WebSocket architecture for real-time data sync with sub-100ms latency under high load.",
+      "Boosted conversion by 40% with a friction-less, multi-domain authentication system (OAuth2, Google Sign-In).",
+      "Bridged client business requirements and scalable technical solutions in a fast-paced startup environment."
+    ]
+  },
+  {
+    role: "Software Developer – Mobile & Backend",
     company: "Techjet",
     duration: "07/2023 – 08/2024",
     location: "Bangalore, Karnataka",
     points: [
-      "Spearheaded Mobile Architecture migration to the BLoC pattern, improving code maintainability.",
-      "Implemented Advanced Native Integration using Platform Channels for hardware functionality.",
-      "Managed CI/CD Pipelines to automate testing and deployment, reducing release cycles.",
-      "Optimized API communication, improving app response times by 20%."
+      "Spearheaded the mobile architecture migration to the BLoC pattern, improving maintainability and testability of complex enterprise apps.",
+      "Bridged Flutter with native Android/iOS libraries via Platform Channels for hardware-specific functionality.",
+      "Managed CI/CD pipelines with Git and cloud build tools, shortening release cycles and sustaining 99.9% crash-free sessions.",
+      "Refactored legacy HTTP implementations to handle complex payloads, improving app response times by 20%."
     ]
   },
   {
-    role: "Flutter Developer",
+    role: "Software Developer – Application Development",
     company: "Bytes",
     duration: "01/2022 – 07/2023",
     location: "Malappuram, Kerala",
     points: [
-      "Developed 'Bytes' Food Delivery App with real-time tracking (Firebase) and secure payments (Razorpay).",
-      "Designed & Shipped complex UI/UX features for 'Building Needs' e-commerce platform.",
-      "Collaborated within Cross-Functional Teams for timely delivery of 3 major app modules."
+      "Developed the 'Bytes' food delivery app with real-time order tracking (Firebase) and secure payments (Razorpay).",
+      "Designed and shipped complex UI/UX features for 'Building Needs', an e-commerce platform for construction materials, across Android and iOS.",
+      "Collaborated with cross-functional teams to define feature specs, delivering 3 major app modules on time."
     ]
   }
 ];
@@ -52,7 +66,7 @@ export default function Experience() {
         className={styles.header}
       >
         <h2 className={styles.title}>Professional Journey</h2>
-        <p className={styles.subtitle}>My workspace details and key achievements</p>
+        <p className={styles.subtitle}>4+ years building mobile, web and backend products</p>
       </motion.div>
 
       <div className={styles.timeline}>

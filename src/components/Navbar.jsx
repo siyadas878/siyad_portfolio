@@ -20,6 +20,7 @@ export default function Navbar() {
         <Link href="#skills">Skills</Link>
         <Link href="#projects">Projects</Link>
         <Link href="#experience">Experience</Link>
+        <Link href="#education">Education</Link>
         <Link href="#contact" className={styles.cta}>Hire Me</Link>
       </nav>
     </motion.header>

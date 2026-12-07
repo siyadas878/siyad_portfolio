@@ -16,7 +16,7 @@ export default function Footer() {
           transition={{ duration: 0.6 }}
           className={styles.contactSection}
         >
-          <h2 className={styles.title}>Let's Connect</h2>
+          <h2 className={styles.title}>Let&apos;s Connect</h2>
           <p className={styles.subtitle}>Feel free to reach out for collaborations or just a friendly hello</p>
           
           <div className={styles.contactGrid}>
@@ -53,10 +53,10 @@ export default function Footer() {
             © {currentYear} Mohammed Siyadh A S. All rights reserved.
           </p>
           <div className={styles.socials}>
-            <a href="https://github.com/siyadas" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
+            <a href="https://github.com/siyadas878" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
               <Github size={20} />
             </a>
-            <a href="https://linkedin.com/in/mohammedsiyadh" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
+            <a href="https://www.linkedin.com/in/mohammed-siyadh-a99b9a26b/" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
               <Linkedin size={20} />
             </a>
             <a href="https://medium.com/@siyadas878" target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
